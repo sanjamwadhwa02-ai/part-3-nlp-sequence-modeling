@@ -1,0 +1,86 @@
+# Part 3 - NLP and Sequence Modeling Mini Project
+
+## Dataset Understanding
+This dataset contains customer support messages for sentiment classification.
+
+Target classes:
+- positive
+- neutral
+- negative
+
+Analysis included:
+- number of records
+- sample messages
+- average text length
+- class distribution
+
+---
+
+## Text Preprocessing
+Performed preprocessing:
+- lowercasing
+- removing special characters
+- tokenization
+- stopword removal
+- sequence padding
+
+---
+
+## Text Vectorization
+TF-IDF was used for baseline model.
+
+Why vectorization?
+Machine learning models cannot understand raw text directly. Text must be converted into numerical vectors.
+
+---
+
+## Baseline Model
+Model:
+Logistic Regression with TF-IDF
+
+Evaluation:
+- classification report
+- confusion matrix
+
+---
+
+## Sequence Model
+LSTM model architecture:
+
+Input sequence
+→ Embedding layer
+→ LSTM layer
+→ Dense layer
+→ Output layer
+
+Loss function:
+Sparse categorical crossentropy
+
+Metric:
+Accuracy
+
+---
+
+## Attention and Transformers
+
+### Why RNN struggles
+RNNs forget earlier information in long sequences.
+
+### How LSTM helps
+LSTM uses memory cells to remember important information longer.
+
+### What attention solves
+Attention helps the model focus on relevant words instead of processing everything equally.
+
+### Why transformers matter
+Transformers process text faster, handle long dependencies better, and power modern AI systems like ChatGPT.
+
+---
+
+## Business Use Case
+Customer support automation.
+
+This model can classify customer sentiment to:
+- detect unhappy customers
+- prioritize urgent complaints
+- improve customer service
